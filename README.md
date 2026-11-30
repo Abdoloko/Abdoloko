@@ -12,7 +12,15 @@
   <img src="https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20internships-brightgreen" />
 </p>
-
+## 🎯 Skill progress (honest levels)
+| Skill | Level |
+|---|---|
+| Linux / Kali | ▰▰▰▱▱ |
+| Python | ▰▰▱▱▱ |
+| Networking | ▰▰▱▱▱ |
+| Web security | ▰▱▱▱▱ |
+| Pentesting | ▰▱▱▱▱ |
+| Blue Team / SOC | ▰▱▱▱▱ |
 ---
 
 ```bash
