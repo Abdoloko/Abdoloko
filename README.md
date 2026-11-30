@@ -11,7 +11,7 @@
 
 ```bash
 $ whoami
-abdoloko, cybersecurity student at FSSM, Marrakech 🇲🇦
+abdoloko, cybersecurity student 
 
 $ cat mission.txt
 Break things legally. Defend them better. Automate the boring parts.
